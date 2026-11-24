@@ -803,6 +803,7 @@ add list=iran-ipv4 address=193.22.20.0/24 comment=iran-ip
 add list=iran-ipv4 address=193.222.51.0/24 comment=iran-ip
 add list=iran-ipv4 address=193.228.136.0/24 comment=iran-ip
 add list=iran-ipv4 address=193.228.168.0/23 comment=iran-ip
+add list=iran-ipv4 address=193.228.200.0/24 comment=iran-ip
 add list=iran-ipv4 address=193.228.90.0/23 comment=iran-ip
 add list=iran-ipv4 address=193.24.103.0/24 comment=iran-ip
 add list=iran-ipv4 address=193.24.105.0/24 comment=iran-ip
