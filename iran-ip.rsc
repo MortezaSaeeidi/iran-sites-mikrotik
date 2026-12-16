@@ -863,6 +863,7 @@ add list=iran-ipv4 address=194.147.164.0/22 comment=iran-ip
 add list=iran-ipv4 address=194.147.170.0/24 comment=iran-ip
 add list=iran-ipv4 address=194.147.212.0/24 comment=iran-ip
 add list=iran-ipv4 address=194.147.222.0/24 comment=iran-ip
+add list=iran-ipv4 address=194.147.42.0/24 comment=iran-ip
 add list=iran-ipv4 address=194.150.165.0/24 comment=iran-ip
 add list=iran-ipv4 address=194.150.68.0/22 comment=iran-ip
 add list=iran-ipv4 address=194.156.140.0/22 comment=iran-ip
