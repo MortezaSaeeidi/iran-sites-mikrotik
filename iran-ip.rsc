@@ -1123,6 +1123,7 @@ add list=iran-ipv4 address=45.11.184.0/22 comment=iran-ip
 add list=iran-ipv4 address=45.128.140.0/22 comment=iran-ip
 add list=iran-ipv4 address=45.129.116.0/22 comment=iran-ip
 add list=iran-ipv4 address=45.129.36.0/22 comment=iran-ip
+add list=iran-ipv4 address=45.13.77.0/24 comment=iran-ip
 add list=iran-ipv4 address=45.132.168.0/21 comment=iran-ip
 add list=iran-ipv4 address=45.132.32.0/24 comment=iran-ip
 add list=iran-ipv4 address=45.134.97.0/24 comment=iran-ip
